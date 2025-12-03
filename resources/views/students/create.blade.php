@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>قائمةالكلاب</title>
+    <title>قائمةjkhjhkjhkjhjk</title>
     <style>
         body {
             font-family: Arial, sans-serif;
