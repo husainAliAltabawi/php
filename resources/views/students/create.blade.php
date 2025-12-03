@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>قائمة الطلاب</title>
+    <title>قائمةالكلاب</title>
     <style>
         body {
             font-family: Arial, sans-serif;
